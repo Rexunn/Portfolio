@@ -38,16 +38,32 @@
             width: 100%;
             border: none;
         }
+
+        /* Phones: 2 buttons side by side, big enough to tap */
+        @media (max-width: 800px) {
+            .back-button-container {
+                display: flex;
+                justify-content: center;
+                gap: 10px;
+                padding: 10px;
+            }
+
+            .back-btn {
+                padding: 13px 14px;
+                font-size: 0.85rem;
+            }
+        }
     </style>
 </head>
 <body>
 
     <div class="back-button-container">
         <a href="index.html" class="back-btn">← Back to Portfolio</a>
+        <a href="TyreseMorgan_CV2026.pdf" target="_blank" rel="noopener" class="back-btn">Open CV</a>
     </div>
 
     <object id="pdf-viewer" data="TyreseMorgan_CV2026.pdf" type="application/pdf" width="100%" height="100%">
-    <div style="text-align: center; padding-top: 5rem; color: white;">
+    <div style="text-align: center; padding: 5rem 1rem 0; color: #26262b;">
         <p>It appears your browser cannot render PDFs directly on this page.</p>
         <br>
         <a href="TyreseMorgan_CV2026.pdf" target="_blank" class="bttn">Click Here to View or Download My CV</a>
