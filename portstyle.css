@@ -1,446 +1,321 @@
+/*
+  HOW THIS FILE IS LAID OUT
+  1. Shared     colours, text, buttons, icons, tags
+  2. Menu
+  3. Sections   home, about, projects, contact
+  4. Dark page  (the Swap button adds "gradient-mode" to the body)
+  5. Phones
+*/
+
+
+/* ---------- 1. SHARED ---------- */
+
+/* the moving colours: slides a big background from side to side */
 @keyframes gradient {
-    0% {
-        background-position: 0% 50%;
-    }
-    50% {
-        background-position: 100% 50%;
-    }
-    100% {
-        background-position: 0% 50%;
-    }
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
 }
 
-/*shared rules, so every section looks the same*/
-*{
-    box-sizing: border-box; /*padding counts as part of the width*/
+* {
+    box-sizing: border-box; /* padding counts as part of the width */
 }
-html{
-    scroll-padding-top: 5rem; /*stops the fixed menu covering titles*/
+html {
+    scroll-padding-top: 5rem; /* stops the fixed menu covering titles */
 }
-
-body{
+body {
     margin: 0;
-    color: #26262b; /*main text color*/
-background: linear-gradient(-45deg, #464fd357, #7c1eb333, #e98c349d);
-background-position: center center;
-background-repeat: no-repeat;/*prevents repeat*/
-background-attachment:fixed;
-position: relative;
-background-size: 400% 400%;
-animation: gradient 10s ease infinite;
-font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    
-}
-
-h1{
-    margin-top: 0;
-    text-align:center;
-    color: white;
-    font-weight: 700;
-    font-size: clamp(2.6rem, 9vw, 5.1rem); /*smallest, preferred, biggest*/
-    transition: transform 0.3s ease;
-}
-h1:hover{   
-    transform: translateY(-5px);
-    background: linear-gradient(-45deg, #1a1d4ec2, #d80a4e65, #1b5227);
-    background-size: 100% 100%;
-    animation: gradient 5s ease infinite; 
-    color: white;
-    
-
-    color:transparent;
-    background-clip:text;
-    
-}
-
-h2{
-    color: white;
-    font-weight: 700;
-    font-size: clamp(2.3rem, 7vw, 3.1rem);
-    margin: 0;
-    transition: transform 0.3s ease;
-}
-
-h3{
-    font-size: 1.5rem;
-}
-
-h4{
-    font-size: 1.2rem;
-    font-weight: 800;
-}
-
-p{
+    color: #26262b;
+    background: linear-gradient(-45deg, #464fd357, #7c1eb333, #e98c349d);
+    background-size: 400% 400%;
+    animation: gradient 10s ease infinite;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.5;
 }
-section{
-    display: block;
+section {
     padding: 5rem 0;
 }
-div{
-    display: block;
-    unicode-bidi: isolate;
-}
-
-
-#banner{
-margin: 0;
-padding: 0;
-box-sizing: content-box;
-background: linear-gradient(-45deg, #464fd393, #7c1eb365, #e98b34);
-background-position: center center;
-background-repeat: no-repeat;/*prevents repeat*/
-background-attachment:fixed;
-position: fixed;
-background-size: 400% 400%;
-animation: gradient 10s ease infinite;
-width: 100%;
-top: 0;
-left: 0;
-z-index: 1000;
-border-bottom:#00000048 solid 5px;
-    -webkit-backdrop-filter: blur(14px) brightness(0.75); /*blurs the page behind, so the links stay readable*/
-    backdrop-filter: blur(14px) brightness(0.75);
-}
-.header-links{
-    display: flex;
-    justify-content: center;
-    margin: 0;
-    padding: 1rem 0;
-}
-
-.link-wrapper{
-    list-style: none;
-    
-    
-}
-.link{
-    display: inline-block;
-    padding: 10px 15px;
-    text-transform: uppercase;
-    text-decoration: none;
-    letter-spacing: 1px;
-    font-weight: 700;
-    color: white;
-}
-.link:hover{
-    transition: transform 0.3s ease;
-    transform: scale(1.1);
-    color: #ffe08a; /*light yellow reads well on both menus*/
-}
-.link:active{
-    color: #ffc933;
-}
-
-
-#home{
-    background: #b18bbb85;
-    min-height: 40rem;
-    display: flex;
-    align-items: center; /*centres the words up and down*/
-    text-align: center;
-}
-
-#home .main-container p{
-    color: white;
-   text-shadow: 1px 1px .5px #000;
-    font-weight: 500;
-    font-size: 1.2rem;
-    
-   
-    
-}
-
-  
-
-.main-container{
+/* keeps the content in the middle and not too wide */
+.main-container {
     width: 92%;
     max-width: 70rem;
     margin: auto;
 }
-
-#resume{
-    margin-top: 1rem;
-}
-
-#about{
-    background: #8b8ebb85;
-
-
-}
-#about h2:hover{
-    transform: translateY(-5px);
-    background: linear-gradient(-45deg, #05a5aad8, #c27012c0, #681225);
-    background-size: 100% 100%;
-    animation: gradient 5s ease infinite; 
-    color:transparent;
-    background-clip:text;
-}
-
-#contact-bttn{
-    margin-top: 1.5rem;
-}
-#pic{
-    width: 100%;
-    max-width: 26rem;
-    height: auto;
-    justify-self: center;
-    border-radius: 10px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-}
-
-
-#skill-list{
-    display: flex;
-    flex-wrap: wrap;
-    gap: .7rem;
-}
-.skills{
-    transition: transform 0.3s ease;
-    font-size: .9rem;
-    font-weight: 600;
-    background: #26262b;
+h1, h2 {
+    margin: 0;
     color: white;
-    padding: .6rem 1.1rem;
-    border-radius: 5px;
+    line-height: 1.2;
 }
-.skills:hover{
-    transform: translateY(-7px);
-    box-shadow: 0 15px 20px rgba(0, 0, 0, 0.3);
-    background: linear-gradient(-45deg, #464fd393, #7c1eb365, #e98b34);
-    background-size: 400% 400%;
-    animation: gradient 7s ease infinite; 
-    color: white;
-}
+/* clamp = smallest size, preferred size, biggest size */
+h1 { font-size: clamp(2.6rem, 9vw, 5.1rem); }
+h2 { font-size: clamp(2.3rem, 7vw, 3.1rem); }
+h3 { font-size: 1.6rem; margin: 0; }
 
-#projects{
-background-color:#bbaa8b85 ;
-
-
-}
-
-#projects h2:hover{
-    transform: translateY(-5px);
-    background: linear-gradient(-45deg, #1a1d4ec2, #d80a4e65, #1b5227);
-    background-size: 100% 100%;
-    animation: gradient 5s ease infinite; 
-
-    color:transparent;
-    background-clip:text;
-}
-/*white line under each title*/
-.section-intro{
+/* the white line under each title */
+.section-intro {
+    margin: 1.5rem 0 3rem;
     color: white;
     font-size: 1.5rem;
     font-weight: 700;
-    margin: 1.5rem 0 3rem;
 }
-/*words on the left, picture on the right*/
-.two-columns{
+/* words on the left, picture on the right */
+.two-columns {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
     align-items: start;
 }
-.two-columns p:first-child{
+.two-columns p:first-child {
     margin-top: 0;
 }
-.project-card{
-    margin-bottom: 5rem;
-}
-.project-card:last-child{
-    margin-bottom: 0;
-}
-.project-card h4{
-    font-size: 1.8rem;
-    margin: 0;
-}
-.project-card ul{
-    padding-left: 1.2rem;
-}
-.project-card li{
-    margin-bottom: 0.4rem;
-}
-.project-preview img{
+.two-columns > img,
+.two-columns picture img {
     width: 100%;
     height: auto;
     border-radius: 10px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
-/*GitHub icon: dark on the light page, light on the dark page*/
-.github-link{
+
+.bttn {
     display: inline-block;
-    color: #26262b;
-    transition: transform 0.3s ease;
-}
-.github-link svg{
-    display: block;
-    width: 2.2rem;
-    fill: currentColor; /*uses the link's color*/
-}
-.github-link:hover{
-    transform: translateY(-5px);
-}
-body.gradient-mode .github-link{
-    color: white;
-}
-#contact{
-    background: linear-gradient(-45deg, #464fd393, #7c1eb365, #e98b34);
-    background-position: center center;
-    background-repeat: no-repeat;/*prevents repeat*/
-    background-attachment:fixed;
-    position: relative;
-    background-size: 400% 400%;
-    animation: gradient 10s ease infinite; 
-    
-}
-
-
-#contact h2:hover{
-    transform: translateY(-5px);
-    background: linear-gradient(-45deg, #62117ad8, #1c5e0bc0, #1ae06d);
-    animation: gradient 5s ease infinite; 
-    color:transparent;
-    background-clip:text;
-}
-
-
-#contact-form{
-    border: #ffffff solid 4px;
-    border-radius: 10px;
-    padding: 1.5rem;
-}
-.form-field{
-    margin-bottom: 1.5rem;
-    color: white;
-    font-weight: 700;
-}
-.form-input{
-    display: block;
-    width: 100%;
-    margin-top: .5rem;
-    padding: 1rem;
-    font-family: inherit;
-    font-size: 1rem;
-    font-weight: 600;
-    color: #333333;
-    background: white;
-    border: 1px solid white;
-    border-radius: 5px;
-}
-#submit-button{
-    min-width: 10rem;
-}
-
-.bttn{
-    text-decoration: none;
+    padding: 0.8rem 1.4rem;
     border: none;
-    font-size: 1rem;
-    font-family: inherit;
-transition: transform 0.3s ease;
+    border-radius: 5px;
     background: #923dd8;
     color: white;
-    text-transform: uppercase;
+    font: inherit;
+    font-weight: 700;
     letter-spacing: 1px;
-    font-weight: 700;
-    display: inline-block;
-    border-radius: 5px;
-    padding: 1rem;
-    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    cursor: pointer;
     transition: transform 0.3s ease;
-    cursor: pointer;
+}
+.bttn:hover {
+    transform: translateY(-5px);
 }
 
-.bttn:hover{
-    transform: translateY(-7px);
-    
-   
-   
-   
+.icon {
+    display: block;
+    width: 2.2rem;
+    transition: transform 0.3s ease;
+}
+.icon:hover {
+    transform: translateY(-5px);
 }
 
-#my-form-status{
+/* the little skill labels */
+.tags {
+    display: flex;
+    flex-wrap: wrap; /* move to a new line when the row is full */
+    gap: 0.6rem;
+    margin: 1.5rem 0;
+}
+.tag {
+    padding: 0.3rem 0.9rem;
+    border-radius: 20px;
+    background: #26262b;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+
+/* ---------- 2. MENU ---------- */
+
+#banner {
+    position: fixed; /* stays at the top when you scroll */
+    top: 0;
+    left: 0;
+    z-index: 1000;   /* sits on top of everything */
+    width: 100%;
+    border-bottom: #00000048 solid 5px;
+    background: linear-gradient(-45deg, #464fd393, #7c1eb365, #e98b34);
+    background-size: 400% 400%;
+    animation: gradient 10s ease infinite;
+    /* blurs the page behind, so the links stay readable */
+    -webkit-backdrop-filter: blur(14px) brightness(0.75);
+    backdrop-filter: blur(14px) brightness(0.75);
+}
+.header-links {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 1rem 0;
+    list-style: none;
+}
+.link {
+    display: inline-block;
+    padding: 10px 15px;
     color: white;
     font-weight: 700;
-    margin-bottom: 0;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: transform 0.3s ease;
 }
-/* toggle button*/
-#theme-toggle{
-    background: transparent;
-    border: 2px solid white;
-    color: white;
-    padding: 5px 15px;
-    border-radius: 20px;
-    cursor: pointer;
-    font-weight: bold;
+.link:hover {
+    transform: scale(1.1);
+    color: #ffe08a;
+}
+#theme-toggle {
     position: absolute;
-    left: 20px;
     top: 22px;
+    left: 20px;
+    padding: 5px 15px;
+    border: 2px solid white;
+    border-radius: 20px;
+    background: transparent;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
     transition: all 0.3s ease;
 }
-
 #theme-toggle:hover {
     background: white;
     color: #923dd8;
 }
 
 
-/* --- WHOLE PAGE --- */
-/* dark base and light text. The section gradients are see-through, so this darkens all of them */
+/* ---------- 3. SECTIONS ---------- */
+
+/* home */
+#home {
+    display: flex;
+    align-items: center; /* centres the words up and down */
+    min-height: 40rem;
+    background: #b18bbb85;
+    text-align: center;
+}
+#home p {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+}
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 1.5rem 0 2rem;
+}
+
+/* about */
+#about {
+    background: #8b8ebb85;
+}
+#pic {
+    max-width: 26rem;
+    justify-self: center;
+}
+
+/* projects */
+#projects {
+    background: #bbaa8b85;
+}
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* two cards in a row */
+    gap: 2rem;
+}
+.card {
+    overflow: hidden; /* cuts the picture to the rounded corners */
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.card-picture {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.card-text {
+    padding: 1.5rem;
+}
+.card-links {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+/* the page you get after pressing View */
+.project-page {
+    min-height: 100vh;
+    padding-top: 9rem;
+}
+.project-page h1 {
+    font-size: clamp(2.3rem, 7vw, 3.1rem);
+}
+.project-page li {
+    margin-bottom: 0.4rem;
+}
+
+/* contact */
+#contact {
+    background: linear-gradient(-45deg, #464fd393, #7c1eb365, #e98b34);
+    background-size: 400% 400%;
+    animation: gradient 10s ease infinite;
+}
+#contact-form {
+    padding: 1.5rem;
+    border: white solid 4px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 700;
+}
+.form-field {
+    margin-bottom: 1.5rem;
+}
+.form-input {
+    display: block;
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 1rem;
+    border: none;
+    border-radius: 5px;
+    background: white;
+    color: #333333;
+    font: inherit;
+}
+
+
+/* ---------- 4. DARK PAGE ---------- */
+
 body.gradient-mode {
     background: #14141c;
     color: #f1f1f5;
 }
-/* every title is white with the same shadow */
-body.gradient-mode h1,
-body.gradient-mode h2 {
-    color: white;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-}
-body.gradient-mode .skills {
-    background: #f1f1f5;
-    color: #26262b;
-}
-
-/* --- SECTION 1: HOME --- */
-/* 1. Background becomes the H1's dark green/red gradient */
-body.gradient-mode #home {
-    background: linear-gradient(-45deg, #1a1d4ec2, #d80a4e65, #1b5227);
-    background-size: 400% 400%;
-    animation: gradient 7s ease infinite; /* Faster animation like the text had */
-}
-
-
-/* --- SECTION 2: ABOUT --- */
-/* 1. Background becomes the H2's teal/orange/maroon gradient */
-body.gradient-mode #about {
-    background: linear-gradient(45deg, #05a5aad8, #c27012c0, #681225);
-    background-size: 400% 400%;
-    animation: gradient 7s ease infinite;
-}
-
-
-/* --- SECTION 3: PROJECTS --- */
-/* 1. Background becomes the H2's gradient */
+/* the section colours are see-through, so the dark body shows underneath */
+body.gradient-mode #home,
 body.gradient-mode #projects {
     background: linear-gradient(-45deg, #1a1d4ec2, #d80a4e65, #1b5227);
     background-size: 400% 400%;
     animation: gradient 7s ease infinite;
 }
-
-
-/* --- SECTION 4: CONTACT --- */
-/* 1. Swap from the default Blue/Orange gradient to the Green/Purple gradient */
+body.gradient-mode #about {
+    background: linear-gradient(45deg, #05a5aad8, #c27012c0, #681225);
+    background-size: 400% 400%;
+    animation: gradient 7s ease infinite;
+}
 body.gradient-mode #contact {
-    /* This is the gradient currently used on your Contact H2 Hover */
     background: linear-gradient(45deg, #62117ad8, #1c5e0bc0, #1ae06d);
     background-size: 400% 400%;
     animation: gradient 7s ease infinite;
 }
+body.gradient-mode .card {
+    background: #26262b;
+}
+body.gradient-mode .tag {
+    background: #f1f1f5;
+    color: #26262b;
+}
+body.gradient-mode .icon {
+    filter: invert(1); /* turns the dark icons light */
+}
 
 
-/* --- PHONES AND SMALL TABLETS --- */
+/* ---------- 5. PHONES ---------- */
 /* last in the file, so these win over the rules above */
+
 @media (max-width: 800px) {
     html {
         scroll-padding-top: 7rem;
@@ -469,18 +344,16 @@ body.gradient-mode #contact {
         padding-top: 7rem;
     }
     .section-intro {
-        font-size: 1.25rem;
         margin: 1rem 0 2rem;
+        font-size: 1.25rem;
     }
-    /* one column: the picture goes under the words */
-    .two-columns {
+    /* everything side by side becomes one column */
+    .two-columns,
+    .card-grid {
         grid-template-columns: minmax(0, 1fr);
         gap: 2rem;
     }
-    #contact-form {
-        padding: 1rem;
-    }
-    #submit-button {
-        width: 100%;
+    .project-page {
+        padding-top: 8rem;
     }
 }

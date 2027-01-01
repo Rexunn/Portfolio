@@ -11,138 +11,121 @@
     <header id="banner">
         <button id="theme-toggle">🎨Swap</button>
         <ul class="header-links">
-            <li class="link-wrapper"><a href="#home" class="link">Home</a></li>
-            <li class="link-wrapper"><a href="#about" class="link">About</a></li>
-            <li class="link-wrapper"><a href="#projects" class="link">Projects</a></li>
-            <li class="link-wrapper"><a href="#contact" class="link">Contact</a></li>
-            <li class="link-wrapper"><a href="CV.html" class="link">Resume</a></li>
+            <li><a href="#home" class="link">Home</a></li>
+            <li><a href="#about" class="link">About</a></li>
+            <li><a href="#projects" class="link">Projects</a></li>
+            <li><a href="#contact" class="link">Contact</a></li>
+            <li><a href="CV.html" class="link">Resume</a></li>
         </ul>
     </header>
 
     <section id="home">
         <div class="main-container">
             <h1>Hi, I'm Tyrese Morgan.</h1>
-            <p>Welcome to my portfolio page. I am a goal-oriented web and software developer building websites, apps and web apps to elevate products' success.</p>
-            <a href="CV.html" id="resume" class="bttn">Resume</a>
+            <p>Computer Science graduate who builds tools, apps and games.</p>
+            <!-- to change an icon, swap the file in the icons folder -->
+            <div class="social-links">
+                <a href="mailto:TyreseM.xunn@gmail.com"><img src="icons/email.svg" alt="Email me" class="icon"></a>
+                <a href="https://www.linkedin.com/in/tyrese-xunn-morgan" target="_blank" rel="noopener"><img src="icons/linkedin.svg" alt="LinkedIn" class="icon"></a>
+                <a href="https://github.com/Rexunn" target="_blank" rel="noopener"><img src="icons/github.svg" alt="GitHub" class="icon"></a>
+            </div>
+            <a href="CV.html" class="bttn">Resume</a>
         </div>
     </section>
 
     <section id="about">
         <div class="main-container">
-            <h2 class="title">About Me</h2>
-            <p class="section-intro">I am a goal-oriented web and software developer</p>
+            <h2>About Me</h2>
+            <p class="section-intro">Looking for my first software engineering role</p>
 
             <div class="two-columns">
                 <!-- left: the words -->
-                <div id="about-left">
-                    <p>Take a look at some of my work in the <strong>Projects</strong> section.</p>
-                    <p>Currently, I'm actively building self-directed portfolio projects. I combine strong architectural problem solving skills and the flexibility to adapt to new technologies. Outside engineering, I enjoy experimenting with passion projects and skateboarding with friends.</p>
-                    <p>I'm open to <strong>Job/Internship</strong> opportunities where I can prove my worth as well as gain some experience under my belt. If you have an opportunity that matches my skillset then by all means please <strong>contact me</strong>.</p>
-                    <p><strong>Here you will find my current skills in the programming and tech field</strong></p>
-                    <div id="skill-list">
-                        <div class="skills">HTML</div>
-                        <div class="skills">CSS</div>
-                        <div class="skills">JavaScript</div>
-                        <div class="skills">Python</div>
-                        <div class="skills">C++</div>
-                        <div class="skills">Django</div>
-                        <div class="skills">SpringBoot</div>
-                        <div class="skills">Git</div>
-                        <div class="skills">GitHub</div>
-                        <div class="skills">SQL</div>
-                        <div class="skills">React</div>
+                <div>
+                    <!-- who I am -->
+                    <p>I'm Tyrese. I graduated from the <strong>University of Leicester</strong> in 2026 with a 2:1 in Computer Science. I spent one year of the degree in Taiwan, at National Taiwan Normal University, where I also studied Mandarin.</p>
+                    <!-- what I did at uni -->
+                    <p>At university I worked in an Agile team to build a full-stack web app with Java and Spring. For my final-year project I made <strong>The Racetrack Game</strong>, where you race computer drivers on tracks the game generates.</p>
+                    <!-- what I build now -->
+                    <p>Now I build tools for problems I run into. <strong>FL Organiser</strong> sorts out messy music project folders, and I'm currently making a notes app you control by swiping, with React Native and TypeScript.</p>
+                    <!-- other work -->
+                    <p>I've worked in customer service and operations since 2021, including at a venue that holds over 2,000 people. It taught me to stay calm when it's busy and to look after the team around me. Away from the screen I'm usually skateboarding with friends.</p>
+                    <!-- what I want -->
+                    <p>I'm after an entry-level role where I can write code every day, get honest feedback and keep getting better. If that sounds like your team, <strong>get in touch</strong>.</p>
+
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">Django</span>
+                        <span class="tag">SpringBoot</span>
+                        <span class="tag">Git</span>
+                        <span class="tag">GitHub</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">React</span>
                     </div>
-                    <a href="#contact" id="contact-bttn" class="bttn">Contact</a>
+                    <a href="#contact" class="bttn">Contact</a>
                 </div>
+
                 <!-- right: the photo -->
-                <img id="pic" src="profile-pic.jpg" alt="Tyrese Morgan Profile Picture">
+                <img id="pic" src="profile-pic.jpg" alt="Tyrese Morgan in his graduation gown">
             </div>
         </div>
     </section>
 
     <section id="projects">
         <div class="main-container">
-            <h2 class="title">Projects</h2>
+            <h2>Projects</h2>
             <p class="section-intro">Here you will find some of the projects I have been working on</p>
 
-            <div class="project-card two-columns">
-                <!-- left: the words -->
-                <div class="project-text">
-                    <h4>FL Organiser</h4>
-                    <p>Producers' and artists' folders get messy really easily when making music. I wanted a tool that could sort it all out for you, so I built one. It puts each FL Studio project in its own folder with its matching audio exports, and shows you the full plan before anything moves.</p>
-                    <p>I built it to test myself. I found the bugs by testing on messy folders, decided how it should handle them, and designed the preview and quarantine rules. I used AI to find documentation, review my code and write two of the functions to my direction.</p>
-                    <div class="project-details">
-                        <p><strong>What it does</strong></p>
-                        <ul>
-                            <li>Shows a preview you can accept or cancel. Cancel and nothing changes.</li>
-                            <li>Never renames or overwrites a file. Duplicates go to a Manual-Review folder.</li>
-                            <li>Matches names even when the punctuation differs, like "Face!!!!.wav" and "Face!.flp".</li>
-                        </ul>
-                        <p><strong>Current limitations</strong></p>
-                        <ul>
-                            <li>It matches by file name only, so it can't tell if another project uses a sample you're moving.</li>
-                            <li>It only sorts .flp, .wav and .mp3 files directly inside the folder you choose.</li>
-                            <li>There is no undo, so back up your folder first.</li>
-                        </ul>
+            <!-- to add a project: copy one card, from <div class="card"> to its closing </div> -->
+            <div class="card-grid">
+                <div class="card">
+                    <img class="card-picture" src="previews/fl-organiser.gif" alt="FL Organiser running in a terminal and moving 6 files into project folders" width="720" height="480">
+                    <div class="card-text">
+                        <h3>FL Organiser</h3>
+                        <p>A Python tool that tidies messy FL Studio folders. It shows you the full plan before it moves a single file.</p>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Command line</span>
+                            <span class="tag">File handling</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="fl-organiser.html" class="bttn">View</a>
+                            <a href="https://github.com/Rexunn/FLOrganizer" target="_blank" rel="noopener">
+                                <img src="icons/github.svg" alt="FL Organiser on GitHub" class="icon">
+                            </a>
+                        </div>
                     </div>
-                    <p><strong>Python</strong></p>
-                    <a href="https://github.com/Rexunn/FLOrganizer" target="_blank" rel="noopener" class="github-link" aria-label="View FL Organiser on GitHub">
-                        <svg viewBox="0 0 16 16" aria-hidden="true">
-                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
-                        </svg>
-                    </a>
                 </div>
-                <!-- right: the GIF. People who turned motion off get the still picture. -->
-                <picture class="project-preview">
-                    <source media="(prefers-reduced-motion: reduce)" srcset="previews/fl-organiser.png">
-                    <img src="previews/fl-organiser.gif" width="720" height="480" loading="lazy" alt="FL Organiser running in a terminal: it lists the planned moves, asks to proceed, then moves 6 files into project folders">
-                </picture>
-            </div>
 
-            <div class="project-card two-columns">
-                <!-- left: the words -->
-                <div class="project-text">
-                    <h4>The Racetrack Game</h4>
-                    <p>My final-year university project: a turn-based racing game where you race three computer drivers on tracks the game generates itself.</p>
-                    <div class="project-details">
-                        <p><strong>Highlights</strong></p>
-                        <ul>
-                            <li><strong>Pathfinding:</strong> the hardest driver plans its route with A* search, taking speed and momentum into account as well as position.</li>
-                            <li><strong>Measured results:</strong> across 17 test tracks, A* found routes just as short as uniform cost search while exploring 82% fewer states.</li>
-                            <li><strong>Generated tracks:</strong> a genetic algorithm evolves new circuits, then smooths them into curves.</li>
-                            <li><strong>Weather:</strong> rain and snow change how the cars accelerate, brake and reach top speed.</li>
-                            <li><strong>Replays:</strong> race a ghost of your best run, with a top 5 leaderboard for each track.</li>
-                            <li><strong>Testing:</strong> unit tests for the pathfinding, plus scripts that run the experiments and draw the charts.</li>
-                        </ul>
+                <div class="card">
+                    <img class="card-picture" src="previews/racetrack-game.gif" alt="The Racetrack Game: cars racing a lap of a generated track" width="720" height="480">
+                    <div class="card-text">
+                        <h3>The Racetrack Game</h3>
+                        <p>My final-year project: a turn-based racing game against three computer drivers, on tracks the game makes itself.</p>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Pygame</span>
+                            <span class="tag">A* search</span>
+                            <span class="tag">Genetic algorithm</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="racetrack-game.html" class="bttn">View</a>
+                            <a href="https://github.com/Rexunn/Uni-Project-The-Racetrack-Game" target="_blank" rel="noopener">
+                                <img src="icons/github.svg" alt="The Racetrack Game on GitHub" class="icon">
+                            </a>
+                        </div>
                     </div>
-                    <p><strong>Python, Pygame</strong></p>
-                    <a href="https://github.com/Rexunn/Uni-Project-The-Racetrack-Game" target="_blank" rel="noopener" class="github-link" aria-label="View The Racetrack Game on GitHub">
-                        <svg viewBox="0 0 16 16" aria-hidden="true">
-                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
-                        </svg>
-                    </a>
                 </div>
-                <!-- right: the GIF. People who turned motion off get the still picture. -->
-                <picture class="project-preview">
-                    <source media="(prefers-reduced-motion: reduce)" srcset="previews/racetrack-game.png">
-                    <img src="previews/racetrack-game.gif" width="720" height="480" loading="lazy" alt="The Racetrack Game: the best route is drawn on a generated track, then the cars race a full lap">
-                </picture>
             </div>
-
-            <!--<div class="project-card">
-                <h4>MochUp Blog</h4>
-                <p>This is a blog created with one other person to show online activity from the social media group "MochUp" on youtube, tiktok, instagram and twitch</p>
-            </div>
-            <div class="project-card">
-                <h4>Project 3</h4>
-                <p>Description of project 3</p>
-            </div>-->
         </div>
     </section>
 
     <section id="contact">
         <div class="main-container">
-            <h2 class="title">Contact Me</h2>
+            <h2>Contact Me</h2>
             <p class="section-intro">Feel free to reach out to me with the form below</p>
 
             <form action="https://formspree.io/f/mzdznbkn" id="contact-form" method="POST">
