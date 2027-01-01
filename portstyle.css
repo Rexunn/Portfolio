@@ -126,18 +126,10 @@ border-bottom:#00000048 solid 5px;
 .link:hover{
     transition: transform 0.3s ease;
     transform: scale(1.1);
-    background: linear-gradient(-45deg, #1a1d4ec2, #d80a4e65, #1b5227);
-    background-size: 100% 100%;
-    animation: gradient 5s ease infinite; 
-
-    
-
-    color:transparent;
-    font-weight: 800;
-    background-clip:text;
+    color: #ffe08a; /*light yellow reads well on both menus*/
 }
 .link:active{
-    color:#55183e;
+    color: #ffc933;
 }
 
 
