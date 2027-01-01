@@ -264,12 +264,61 @@ background-color:#bbaa8b85 ;
     color:transparent;
     background-clip:text;
 }
+.projects-intro{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: left;
+    margin-bottom: 3rem;
+}
 .project-card{
-display: grid;
-text-align: center;
-grid-template-columns: 1fr;
-gap: 2rem;
-margin-bottom: 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /*words on the left, preview on the right*/
+    gap: 3rem;
+    align-items: start;
+    margin-bottom: 5rem;
+}
+.project-card h4{
+    font-size: 1.8rem;
+    margin: 0;
+}
+.project-card p{
+    text-align: left;
+}
+.project-card ul{
+    padding-left: 1.2rem;
+}
+.project-card li{
+    margin-bottom: 0.4rem;
+}
+.project-preview img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+/*GitHub icon: dark on the light page, light on the dark page*/
+.github-link{
+    display: inline-block;
+    color: #26262b;
+    transition: transform 0.3s ease;
+}
+.github-link svg{
+    display: block;
+    width: 2.2rem;
+    fill: currentColor; /*uses the link's color*/
+}
+.github-link:hover{
+    transform: translateY(-5px);
+}
+body.gradient-mode .github-link{
+    color: white;
+}
+/*phones: preview goes under the words*/
+@media (max-width: 800px){
+    .project-card{
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
 
 #contact{
