@@ -68,6 +68,7 @@ h3 { font-size: 1.6rem; margin: 0; }
 .two-columns p:first-child {
     margin-top: 0;
 }
+/* big pictures only, so the small icons don't stretch */
 .two-columns > img,
 .two-columns picture img {
     width: 100%;
@@ -83,7 +84,7 @@ h3 { font-size: 1.6rem; margin: 0; }
     border-radius: 5px;
     background: #923dd8;
     color: white;
-    font: inherit;
+    font: inherit; /* use the same font as the rest of the page */
     font-weight: 700;
     letter-spacing: 1px;
     text-decoration: none;
@@ -134,7 +135,7 @@ h3 { font-size: 1.6rem; margin: 0; }
     background-size: 400% 400%;
     animation: gradient 10s ease infinite;
     /* blurs the page behind, so the links stay readable */
-    -webkit-backdrop-filter: blur(14px) brightness(0.75);
+    -webkit-backdrop-filter: blur(14px) brightness(0.75); /* same line again, for Safari */
     backdrop-filter: blur(14px) brightness(0.75);
 }
 .header-links {
@@ -206,7 +207,7 @@ h3 { font-size: 1.6rem; margin: 0; }
 }
 #pic {
     max-width: 26rem;
-    justify-self: center;
+    justify-self: center; /* middle of its column */
 }
 
 /* projects */
@@ -274,7 +275,7 @@ h3 { font-size: 1.6rem; margin: 0; }
     border-radius: 5px;
     background: white;
     color: #333333;
-    font: inherit;
+    font: inherit; /* use the same font as the rest of the page */
 }
 
 
@@ -316,7 +317,7 @@ body.gradient-mode .icon {
 /* ---------- 5. PHONES ---------- */
 /* last in the file, so these win over the rules above */
 
-@media (max-width: 800px) {
+@media (max-width: 800px) { /* only used on screens 800px wide or less */
     html {
         scroll-padding-top: 7rem;
     }
@@ -347,10 +348,10 @@ body.gradient-mode .icon {
         margin: 1rem 0 2rem;
         font-size: 1.25rem;
     }
-    /* everything side by side becomes one column */
+    /* stacks the words and pictures */
     .two-columns,
     .card-grid {
-        grid-template-columns: minmax(0, 1fr);
+        grid-template-columns: 1fr; /* one column instead of two */
         gap: 2rem;
     }
     .project-page {
