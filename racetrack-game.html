@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Racetrack Game | Tyrese Morgan</title>
+    <link rel="stylesheet" href="portstyle.css">
+    <script src="portscript.js" defer></script>
+</head>
+<body>
+    <header id="banner">
+        <button id="theme-toggle">🎨Swap</button>
+        <ul class="header-links">
+            <li><a href="index.html#home" class="link">Home</a></li>
+            <li><a href="index.html#about" class="link">About</a></li>
+            <li><a href="index.html#projects" class="link">Projects</a></li>
+            <li><a href="index.html#contact" class="link">Contact</a></li>
+            <li><a href="CV.html" class="link">Resume</a></li>
+        </ul>
+    </header>
+
+    <section id="projects" class="project-page">
+        <div class="main-container">
+            <h1>The Racetrack Game</h1>
+            <p class="section-intro">My final-year university project</p>
+
+            <div class="two-columns">
+                <!-- left: the words -->
+                <div>
+                    <p>My final-year university project: a turn-based racing game where you race three computer drivers on tracks the game generates itself.</p>
+                    <p><strong>Highlights</strong></p>
+                    <ul>
+                        <li><strong>Pathfinding:</strong> the hardest driver plans its route with A* search, taking speed and momentum into account as well as position.</li>
+                        <li><strong>Measured results:</strong> across 17 test tracks, A* found routes just as short as uniform cost search while exploring 82% fewer states.</li>
+                        <li><strong>Generated tracks:</strong> a genetic algorithm evolves new circuits, then smooths them into curves.</li>
+                        <li><strong>Weather:</strong> rain and snow change how the cars accelerate, brake and reach top speed.</li>
+                        <li><strong>Replays:</strong> race a ghost of your best run, with a top 5 leaderboard for each track.</li>
+                        <li><strong>Testing:</strong> unit tests for the pathfinding, plus scripts that run the experiments and draw the charts.</li>
+                    </ul>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Pygame</span>
+                        <span class="tag">A* search</span>
+                        <span class="tag">Genetic algorithm</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="index.html#projects" class="bttn">Back</a>
+                        <a href="https://github.com/Rexunn/Uni-Project-The-Racetrack-Game" target="_blank" rel="noopener">
+                            <img src="icons/github.svg" alt="The Racetrack Game on GitHub" class="icon">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- right: the GIF -->
+                <!-- people who turned motion off on their device get the still picture -->
+                <picture>
+                    <source media="(prefers-reduced-motion: reduce)" srcset="previews/racetrack-game.png">
+                    <img src="previews/racetrack-game.gif" alt="The Racetrack Game: cars racing a lap of a generated track" width="720" height="480">
+                </picture>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

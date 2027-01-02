@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FL Organiser | Tyrese Morgan</title>
+    <link rel="stylesheet" href="portstyle.css">
+    <script src="portscript.js" defer></script>
+</head>
+<body>
+    <header id="banner">
+        <button id="theme-toggle">🎨Swap</button>
+        <ul class="header-links">
+            <li><a href="index.html#home" class="link">Home</a></li>
+            <li><a href="index.html#about" class="link">About</a></li>
+            <li><a href="index.html#projects" class="link">Projects</a></li>
+            <li><a href="index.html#contact" class="link">Contact</a></li>
+            <li><a href="CV.html" class="link">Resume</a></li>
+        </ul>
+    </header>
+
+    <section id="projects" class="project-page">
+        <div class="main-container">
+            <h1>FL Organiser</h1>
+            <p class="section-intro">A Python tool that tidies messy FL Studio folders</p>
+
+            <div class="two-columns">
+                <!-- left: the words -->
+                <div>
+                    <p>Producers' and artists' folders get messy really easily when making music. I wanted a tool that could sort it all out for you, so I built one. It puts each FL Studio project in its own folder with its matching audio exports, and shows you the full plan before anything moves.</p>
+                    <p>I built it to test myself. I found the bugs by testing on messy folders, decided how it should handle them, and designed the preview and quarantine rules. I used AI to find documentation, review my code and write two of the functions to my direction.</p>
+                    <p><strong>What it does</strong></p>
+                    <ul>
+                        <li>Shows a preview you can accept or cancel. Cancel and nothing changes.</li>
+                        <li>Never renames or overwrites a file. Duplicates go to a Manual-Review folder.</li>
+                        <li>Matches names even when the punctuation differs, like "Face!!!!.wav" and "Face!.flp".</li>
+                    </ul>
+                    <p><strong>Current limitations</strong></p>
+                    <ul>
+                        <li>It matches by file name only, so it can't tell if another project uses a sample you're moving.</li>
+                        <li>It only sorts .flp, .wav and .mp3 files directly inside the folder you choose.</li>
+                        <li>There is no undo, so back up your folder first.</li>
+                    </ul>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Command line</span>
+                        <span class="tag">File handling</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="index.html#projects" class="bttn">Back</a>
+                        <a href="https://github.com/Rexunn/FLOrganizer" target="_blank" rel="noopener">
+                            <img src="icons/github.svg" alt="FL Organiser on GitHub" class="icon">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- right: the GIF -->
+                <!-- people who turned motion off on their device get the still picture -->
+                <picture>
+                    <source media="(prefers-reduced-motion: reduce)" srcset="previews/fl-organiser.png">
+                    <img src="previews/fl-organiser.gif" alt="FL Organiser running in a terminal and moving 6 files into project folders" width="720" height="480">
+                </picture>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
